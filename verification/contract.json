@@ -3,6 +3,6 @@
   "domain": "同一字节串的 9 个分界位置，两两交叉检查，防止串联歧义。",
   "mutant": [
     "    for s in [compiler, target, source, lock] { format(buf, s.len, \"#\"); buf.append(s); }",
-    "    for s in [compiler, target, source, lock] { format(buf, 0, \"\"); buf.append(s); }"
+    "    for s in [compiler, target, source, lock] { format(buf, \"\"); buf.append(s); }"
   ]
 }
